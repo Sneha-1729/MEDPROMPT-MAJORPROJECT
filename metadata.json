@@ -1,0 +1,5 @@
+{
+  "name": "MedPrompt",
+  "description": "AI-Powered Medical Report Accessibility",
+  "requestFramePermissions": ["microphone"]
+}
